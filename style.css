@@ -1,0 +1,23 @@
+/*
+Theme Name: Wheelfy
+Theme URI: https://wheelfy.com
+Author: Wheelfy Team
+Author URI: https://wheelfy.com
+Description: A premium WordPress theme for automotive services, car maintenance, and car sales platform.
+Version: 1.0.3
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wheelfy
+Tags: automotive, car-maintenance, car-sales, business, modern, dark-theme
+*/
+
+/* 
+ * This file is required by WordPress for theme identification.
+ * All theme styles are loaded from dist/style.css via functions.php
+ */
+
+
+ 
